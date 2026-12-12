@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  background: #172033;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.header p {
+  margin-top: 10px;
+}
+
+.dashboard {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.status-card,
+.safety-card,
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.status-card {
+  text-align: center;
+}
+
+.status {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  margin: 15px;
+}
+
+.status.alert {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status.drowsy {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.buttons button {
+  margin: 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  text-align: center;
+}
+
+.stat-card strong {
+  font-size: 32px;
+}
+
+.safety-card {
+  text-align: center;
+}
+
+.safety-card p {
+  font-size: 18px;
+}
